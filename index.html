@@ -1,13 +1,13 @@
 ---
 layout: default
 title: ""
-description: "Applied AI Engineer. I build LLM agents and the evaluation systems that keep them honest in production, autonomous agents, evals, retrieval."
+description: "Applied AI Engineer. I build LLM agents and the evaluation systems that keep them honest in production, autonomous agents, LLM-as-judge, agentic workflows."
 ---
 
 <section class="hero hero-big">
   <h1>Hi, I'm Ishan.</h1>
   <p class="tagline">
-    <strong>Applied AI Engineer.</strong> I build LLM agents and the evals that keep them honest in production. Autonomous agents that triage and fix, model evaluation you can actually trust, and retrieval that knows when to say "I don't know."
+    <strong>Applied AI Engineer.</strong> I build LLM agents that do real work in production, and the evaluation systems that keep them honest. Autonomous agents that triage, fix, and ship, with a human in the loop where it counts.
   </p>
   <p class="tagline tagline-sub">
     Open to senior AI roles, including Europe.
@@ -26,6 +26,13 @@ description: "Applied AI Engineer. I build LLM agents and the evaluation systems
       <h3 class="feature-title">tribunal: Audit Your LLM Judge</h3>
       <p class="feature-lede">Everyone grades their AI with an LLM judge. Almost nobody checks whether the judge is any good. tribunal probes it for consistency, verbosity bias, and discrimination, label-free, no meta-judge, with confidence intervals so a flag is real and not noise.</p>
       <div class="feature-cta">view on github <span class="arrow">→</span></div>
+    </a>
+
+    <a class="feature-card tone-3" href="{{ '/builds/on-call-agent/' | relative_url }}">
+      <div class="feature-eyebrow">LangGraph · root-cause · CI/CD</div>
+      <h3 class="feature-title">The On-Call Agent That Ships Its Own Fixes</h3>
+      <p class="feature-lede">An autonomous agent that reads logs and distributed traces, finds the root cause, writes a test, and opens a tested fix as a PR. Propose-don't-merge, evidence-first, gated by a human on anything consequential.</p>
+      <div class="feature-cta">read the write-up <span class="arrow">→</span></div>
     </a>
 
     <a class="feature-card tone-1" href="{{ '/builds/semantic-candidate-matching/' | relative_url }}">
