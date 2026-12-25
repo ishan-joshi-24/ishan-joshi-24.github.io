@@ -2,26 +2,26 @@
 layout: page
 title: About
 permalink: /about/
-description: Applied AI Engineer. LLM and retrieval systems in production.
+description: Senior AI Engineer. LLM and retrieval systems in production.
 ---
 
-I'm an **Applied AI Engineer**. I ship LLM and retrieval systems that hold up in production. Semantic search at hundreds-of-thousands scale, agent backends that act on real platforms, document parsers that know when to say "I don't know."
+I'm a **Senior AI Engineer** building applied-AI systems in consumer tech. I ship LLM and retrieval systems that hold up in production. Autonomous on-call agents that triage and fix, LLM-as-judge evaluation that keeps them honest, semantic search at hundreds-of-thousands scale, agent backends that act on real platforms, and document parsers that know when to say "I don't know."
 
 I own these features end-to-end. Schema design, embedding pipelines, prompt structure, the audit prompts that gate model output, the caches and crons underneath, and the production observability that tells me when something is drifting. The model call is one line of code. Building around it so it survives users is the actual job.
 
 ---
 
 <div class="about-row">
-  <span class="label">Title</span>
-  <span class="value">Applied AI Engineer</span>
+  <span class="label">Now</span>
+  <span class="value">Senior AI Engineer · consumer tech</span>
 </div>
 <div class="about-row">
   <span class="label">Open to</span>
-  <span class="value">Senior AI roles · Remote or hybrid</span>
+  <span class="value">Senior AI roles · Europe (open to relocation) · remote or hybrid</span>
 </div>
 <div class="about-row">
   <span class="label">AI / LLM</span>
-  <span class="value">OpenAI · LangChain · pgvector · HNSW · embeddings · prompt design</span>
+  <span class="value">Anthropic · OpenAI · LangGraph · LangChain · agentic workflows · LLM-as-judge & evals · RAG · pgvector · HNSW · embeddings · prompt design</span>
 </div>
 <div class="about-row">
   <span class="label">Backend</span>

@@ -10,3 +10,6 @@ vendor
 *.png
 !portfolio_profile.png
 !assets/**/*.png
+
+# private outreach templates, never publish
+referral-message-templates.txt
